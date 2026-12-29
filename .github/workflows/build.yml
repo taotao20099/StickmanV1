@@ -1,3 +1,4 @@
+
 name: Build GBA ROM
 
 on:
@@ -10,13 +11,18 @@ jobs:
     runs-on: ubuntu-latest
     container:
       image: devkitpro/devkitarm:latest
+
     steps:
       - uses: actions/checkout@v4
+
       - name: Install GBA libraries
-        run: dkp-pacman -Sy --noconfirm gba-dev
+        run: dkp-pacman -S --noconfirm gba-dev
+
       - name: Build ROM
         run: make
+
       - uses: actions/upload-artifact@v4
         with:
           name: stickman_rpg_gba
           path: stickman_rpg.gba
+          
