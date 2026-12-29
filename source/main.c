@@ -7,7 +7,6 @@
 
 #define SCREEN_W 240
 #define SCREEN_H 160
-#define VRAM ((u16*)0x06000000)
 
 static inline u16 rgb15(u8 r, u8 g, u8 b) {
     return (r & 31) | ((g & 31) << 5) | ((b & 31) << 10);
