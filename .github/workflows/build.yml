@@ -19,4 +19,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: stickman_rpg_gba
-          path: stickman_rpg.gba
+          path: build/stickman_rpg.gba
