@@ -12,8 +12,8 @@ jobs:
       image: devkitpro/devkitarm:latest
     steps:
       - uses: actions/checkout@v4
-      - name: Build ROM
-        run: make
+      - name: Install GBA libraries
+        run: dkp-pacman -Sy --noconfirm gba-dev
       - uses: actions/upload-artifact@v4
         with:
           name: stickman_rpg_gba
