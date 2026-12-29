@@ -14,6 +14,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Install GBA libraries
         run: dkp-pacman -Sy --noconfirm gba-dev
+      - name: Build ROM
+        run: make
       - uses: actions/upload-artifact@v4
         with:
           name: stickman_rpg_gba
