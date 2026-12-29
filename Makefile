@@ -14,7 +14,7 @@ SOURCES     := source
 INCLUDES    := include
 
 ARCH        := -mthumb -mthumb-interwork
-CFLAGS      := -CFLAGS := -g -Wall -O2 -mcpu=arm7tdmi -mtune=arm7tdmi -fomit-frame-pointer -ffast-math $(ARCH) $(INCLUDE)
+CFLAGS      := -g -Wall -O2 -mcpu=arm7tdmi -mtune=arm7tdmi -fomit-frame-pointer -ffast-math $(ARCH) $(INCLUDE)
 CXXFLAGS    := $(CFLAGS) -fno-rtti -fno-exceptions
 ASFLAGS     := -g $(ARCH)
 LDFLAGS     := -g $(ARCH) -Wl,-Map,$(notdir $*.map)
